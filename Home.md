@@ -1,1 +1,1 @@
-Welcome to the Virtual-Dev wiki!
+Welcome to the Virtual Universe Stable Dev wiki!
